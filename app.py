@@ -174,7 +174,7 @@ def parse_single_line(line):
 # Streamlit UI
 # ============================================================
 st.set_page_config("Jet Power &Lobe Magnetic Field Estimator v3", "🌌", layout="wide")
-st.title("MAGJET: Jet Power and Magnetic Fields in Radio Galaxies")
+st.title("MAGJET [Magnetic Fields and Jet Power in Radio Galaxies]")
 
 st.markdown(
     """

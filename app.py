@@ -178,9 +178,9 @@ st.title("🌀 Jet Power & Lobe Magnetic Field Estimator v3")
 
 st.markdown(
     """
-    <div style="text-align: center; font-size: 1.2rem; line-height: 1.7; margin-top: -0.4rem; margin-bottom: 1.5rem;">
+    <div style="text-align: center; font-size: 1.5rem; line-height: 1.7; margin-top: -0.4rem; margin-bottom: 1.5rem;">
         Created by <strong>Arnav Sharma</strong><br>
-        Under the guidance of <strong>Dr. Chiranjib Konar</strong>
+        Under the supervision of <strong>Dr. Chiranjib Konar</strong>
     </div>
     """,
     unsafe_allow_html=True
